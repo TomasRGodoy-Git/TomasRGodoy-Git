@@ -1,50 +1,49 @@
+# Tomás Godoy
 
-<h1 align="center">Hey There,  I'm Tomas!  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"></h1>
-<h3 align="center">A passionate and motivated scientist</h3>
+**Credit Risk Strategy & Decisioning | Consumer Lending & Credit Cards | Risk-Based Pricing**  
+Milan, Italy · [LinkedIn](https://www.linkedin.com/in/tomas-r-godoy/)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tomasrgodoy-git&label=Profile%20views&color=0e75b6&style=flat" alt="tomasrgodoy-git" /> </p>
+---
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tomasrgodoy-git" alt="tomasrgodoy-git" /></a> </p>
+### Overview
 
-<p align="left"> <a href="https://twitter.com/_tomasgodoy" target="blank"><img src="https://img.shields.io/twitter/follow/_tomasgodoy?logo=twitter&style=for-the-badge" alt="_tomasgodoy" /></a> </p>
+Credit risk specialist with experience across retail banking and financial services consulting, focusing on the intersection of quantitative modelling, commercial strategy, and credit decisioning. 
 
-- 🔭 I’m currently studying [Data Science and Economics at the University of Milan](https://dse-lm91.cdl.unimi.it/en) 🎓 
+My work centres on translating statistical risk outputs into actionable lending policies—balancing portfolio growth, credit quality, and risk-adjusted profitability across the full credit lifecycle.
 
-- 🌱 I’m currently learning **Deep Learning, Natural Language Processing**
+---
 
-- 💬 Ask me about **Machine Learning, Time Series**
+### Areas of Expertise
 
-- 📫 How to reach me **tomasrgodoy@gmail.com**
+* **Credit Strategy & Decisioning:** Underwriting frameworks, admission policies, credit limit assignment, decision engine validation, and champion/challenger testing.
+* **Lending Economics & Pricing:** Risk-based pricing, cash-flow modelling, break-even PD analysis, NPV optimisation, and risk-adjusted return assessment.
+* **Quantitative Risk & Regulation:** Retail scorecards, PD / LGD / EAD modelling, IFRS 9 Expected Credit Loss (ECL), model validation, calibration, and stability monitoring (PSI / drift).
+* **Executive Communication & Delivery:** Structuring analytical findings for senior stakeholders and C-level committees, alongside functional mentoring and workflow automation.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/_tomasgodoy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="_tomasgodoy" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/tomas-r-godoy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tomas-r-godoy" height="30" width="40" /></a>
-<a href="https://kaggle.com/tomasgodoy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="tomasgodoy" height="30" width="40" /></a>
-<a href="https://instagram.com/_tomasgodoy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_tomasgodoy" height="30" width="40" /></a>
-<a href="https://medium.com/@tomasgodin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@tomasgodin" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/tomasrgodoy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="tomasrgodoy" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools <img src="https://github.com/ritik307/ritik307/blob/main/images/laptop.gif" width="70">:</h3>
-<p align="center"> 
- <a href="https://www.python.org/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" alt="git" /> </a>
- <a href="https://www.r-project.org/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="git" /> </a>
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> 
- <a href="https://scikit-learn.org/stable/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit" width="40" height="60"/> </a> 
-  <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/></a> 
-   <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a>   
- <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> 
- <a href="https://www.latex-project.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/9/92/LaTeX_logo.svg" alt="postman" width="60" height="40"/> </a> 
- 
-</p>
+### Technical Stack
 
+* **Data & Quantitative Modelling:** Python (`pandas`, `scikit-learn`, `statsmodels`), SQL, SAS, R, Stata, MATLAB
+* **Cloud & Big Data:** AWS (SageMaker, Athena, Glue), PySpark, Databricks
+* **Decisioning & Analytics:** Applied Machine Learning, Statistical Inference, Excel / VBA
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tomasrgodoy-git&show_icons=true&locale=en" alt="tomasrgodoy-git" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tomasrgodoy-git&" alt="tomasrgodoy-git" /></p>
+### Featured Portfolio
 
-<p><img align="center" src="https://i.giphy.com/media/YnkMcHgNIMW4Yfmjxr/200.webp" /></p>
+#### [`credit-risk-lab`](https://github.com/TomasRGodoy-Git/credit-risk-lab)
+An end-to-end, synthetic-data quantitative portfolio demonstrating practical credit risk decisioning, lending economics, and portfolio tail risk:
+1. **Credit Strategy Simulator:** Champion/challenger comparison (Scorecard vs. Gradient Boosting), cut-off optimisation, swap-in/swap-out analysis, and bootstrap uncertainty testing.
+2. **Credit Scorecard & Model Validation:** Monotone WoE/IV binning, logistic regression scorecards (600/20 PDO), discrimination and calibration diagnostics (AUC, Gini, KS, Brier Score), and PSI drift monitoring.
+3. **Lending Economics & Profitability:** 24-month loan amortisation, CPR prepayment, funding costs, recovery lags, break-even interest rates, and scenario stress testing.
+4. **Monte Carlo Tail Risk:** 30,000 paired lifetime worlds via a Gaussian one-factor copula evaluating 99% VaR, 99% Expected Shortfall, and downside equity NPV.
 
+*All portfolio projects use exclusively synthetic data and independent methodologies.*
+
+---
+
+### Connect
+
+* **LinkedIn:** [linkedin.com/in/tomas-r-godoy](https://www.linkedin.com/in/tomas-r-godoy/)
+* **Location:** Milan, Italy (open to opportunities in Milan, Madrid, Switzerland, and international remote)
